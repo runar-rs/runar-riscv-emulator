@@ -1,0 +1,14 @@
+[package]
+name = "riscv-guest-tests"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "riscv-guest-tests"
+path = "src/main.rs"
+
+[dependencies]
+riscv-test-support = { path = "../../../crates/riscv-test-support" }
+
+[profile.dev]
+panic = "abort"
